@@ -29,3 +29,42 @@ You can use the balance request to find out what is the availale amount on a cre
 GET operation is possible for the request
 End point for this opeation:
 `{{baseUrl}}/v1/balance`
+
+Responses will return standart code
+Response code `200:OK`
+`{`
+    `"object": "balance",`
+    `"available": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "bgn",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"livemode": false,`
+    `"pending": [`
+        `{`
+            `"amount": 0,`
+            `"currency": "bgn",`
+            `"source_types": {`
+                `"card": 0`
+            `}`
+        `}`
+    `],`
+    `"refund_and_dispute_prefunding": {`
+        `"available": [`
+            `{`
+                `"amount": 0,`
+                `"currency": "bgn"`
+            `}`
+        `],`
+        `"pending": [`
+            `{`
+                `"amount": 0,`
+                `"currency": "bgn"`
+            `}`
+        `]`
+    `}`
+`}`
