@@ -30,8 +30,9 @@ GET operation is possible for the request
 End point for this opeation:
 `{{baseUrl}}/v1/balance`
 
-Responses will return standart code
+#### Responses will return standart code
 Response code `200:OK`
+400 Bad Request
 `{`
     `"object": "balance",`
     `"available": [`
@@ -68,3 +69,5 @@ Response code `200:OK`
         `]`
     `}`
 `}`
+#### Parameters:
+`parameter1`- this is when you should use it; type; optional/mandatory; do we have prefixed values;enter an example
