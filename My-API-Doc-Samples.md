@@ -72,3 +72,4 @@ Response code `200:OK`
 `}`
 #### Parameters:
 `parameter1`- this is when you should use it; type; optional/mandatory; do we have prefixed values;enter an example
+### Charges
