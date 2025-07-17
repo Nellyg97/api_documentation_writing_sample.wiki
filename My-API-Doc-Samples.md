@@ -2,6 +2,7 @@ This is the technical writing portfolio of Nelly.
 
 # Samples Stripe API Documentation
 ## Introduction
+
 --> what is Stripe; what is the API about; use the API for finance management of online store
 ## How to Connect to the Stripe API?
 To connect to the API Stripe, you need to use the https://api.stripe.com base URL.
